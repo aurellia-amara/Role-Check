@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stage | Role Check</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="game-body">
+
+    <div class="wrapper">
+        <header class="game-header">
+            <h1 class="logo-gold">STAGE</h1>
+            <div class="stats-row">
+                <span id="display-attempts">ATTEMPTS 0/10</span>
+                <span class="user-stats">👤 🟡 67</span>
+            </div>
+        </header>
+
+        <main class="game-content">
+            <div class="spotlight-container">
+                <div class="clue-card spotlight">
+                    <div class="icon-box">🚩</div>
+                    <p class="label">COUNTRY FLAG</p>
+                </div>
+                <div class="clue-card">
+                    <p id="val-pop" class="value">--</p>
+                    <p class="label">POPULAR AS</p>
+                </div>
+                <div class="clue-card spotlight">
+                    <p id="val-debut" class="value">--</p>
+                    <p class="label">DEBUT</p>
+                </div>
+                <div class="clue-card">
+                    <p id="val-gender" class="value">--</p>
+                    <p class="label">GENDER</p>
+                </div>
+            </div>
+
+            <section class="input-area">
+                <h2>MAKE YOUR GUESS...</h2>
+                <input type="text" id="user-guess" placeholder="ANSWER">
+                <button id="btn-play" class="figma-red-btn">PLAY ▶</button>
+            </section>
+        </main>
+    </div>
+
+    <div id="game-modal" class="modal">
+        <div class="modal-box">
+            <h2 id="modal-title">TITLE</h2>
+            <p id="modal-text">Message goes here.</p>
+            <p style="font-size: 0.8rem; color: #666; margin-top: 10px;">Come back tomorrow for a new artist!</p>
+        </div>
+    </div>
+
+    <footer class="contact-footer">
+        <div class="contact-text">
+            <h3>CONTACT US</h3>
+            <p>@STAGE.UI</p>
+            <p>@LAB.PROMED.UI</p>
+        </div>
+        <div class="footer-logo-box">STAGE</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
